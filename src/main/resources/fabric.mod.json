@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "swift_blade",
+  "version": "${version}",
+  "name": "Swift Blade",
+  "description": "A magical sword that grants a temporary burst of speed when right-clicked.",
+  "authors": [
+    "ModForge AI"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.swift_blade.SwiftBlade"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.19",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
